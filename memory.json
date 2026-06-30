@@ -1,0 +1,9 @@
+{
+  "npc_name": "Grog",
+  "emotions": {
+    "friendship": 0.3,
+    "anger": 0.0,
+    "fear": 0.1
+  },
+  "interaction_count": 0
+}
